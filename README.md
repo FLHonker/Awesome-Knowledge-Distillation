@@ -28,6 +28,7 @@
   - [Model Pruning or Quantization](#model-pruning-or-quantization)
   - [Beyond](#beyond)
   - [Distiller Tools](#distiller-tools)
+- [guardian-agent-prompts](https://github.com/milkomida77/guardian-agent-prompts) - 49 production-tested AI agent system prompts for knowledge distillation workflow orchestration, automated model compression management, and multi-agent coordination. MIT licensed.
 
 ## Different forms of knowledge
 
