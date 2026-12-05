@@ -1,7 +1,7 @@
 # Awesome Knowledge-Distillation
 
 
-![counter](https://img.shields.io/badge/Number-658-green) 
+![counter](https://img.shields.io/badge/Number-659-green) 
 [![star](https://img.shields.io/github/stars/FLHonker/Awesome-Knowledge-Distillation?label=star&style=social)](https://github.com/FLHonker/Awesome-Knowledge-Distillation)
 
 - [Awesome Knowledge-Distillation](#awesome-knowledge-distillation)
@@ -803,6 +803,7 @@ Distillation and Cross-modal Matching. Wu, Bofeng et al. arViv:2105.08252
 32. A statistical perspective on distillation. Aditya et al(Google). ICML 2021
 33. (survey) Data-Free Knowledge Transfer: A Survey. Liu, Yuang et al. arXiv:2112.15278
 34. Knowledge Distillation Beyond Model Compression. Choi, Sarfraz et. al. arxiv:2007.01493
+35. Knowledge Cascade: Reverse Knowledge Distillation on Nonparametric Multivariate Functional Estimation. Fang, Luyang et al. JMLR 2026
 
 ## Distiller Tools
 
